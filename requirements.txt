@@ -1,0 +1,4 @@
+# Text mode needs NO packages. These are only for optional voice mode.
+SpeechRecognition>=3.10
+pyttsx3>=2.90
+PyAudio>=0.2.14
