@@ -52,3 +52,10 @@ Never share your `.env` file or real keys with anyone.
 
 ## Tests
 `python -m unittest discover tests`
+
+## Skills / স্কিল
+The `skills/` folder holds the owner's master form and skill lists.
+With an AI API key connected, Jarvis reads the relevant skill file before
+that kind of work; without a key they are reference files only.
+`skills/` ফোল্ডারে master form ও skill list আছে। AI API key থাকলে Jarvis
+কাজের আগে সংশ্লিষ্ট skill পড়বে; key না থাকলে এগুলো reference মাত্র।
